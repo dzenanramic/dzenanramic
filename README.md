@@ -19,9 +19,11 @@ Developer from Bosnia and Herzegovina building practical web apps and tools with
 
 ## 📌 Pinned projects
 
-- [**job-assistant**](https://github.com/dzenanramic/job-assistant) - Job application helper
-- [**vaktija-scraper**](https://github.com/dzenanramic/vaktija-scraper) - Prayer times scraper built with Python
-- [**library-management-system**](https://github.com/dzenanramic/library-management-system) - Library management app
+- [**job-assistant**](https://github.com/dzenanramic/job-assistant) - Chrome extension + NestJS backend that analyzes job ads and your CV with AI
+- [**vaktija-scraper**](https://github.com/dzenanramic/vaktija-scraper) - Python CLI + library for fetching prayer times from vaktija.eu, with automatic Supabase sync via GitHub Actions
+- [**library-management-system**](https://github.com/dzenanramic/library-management-system) - Full-stack library management app (React + Vite, FastAPI, Docker)
+- [**vakovrijeme**](https://github.com/dzenanramic/vakovrijeme) - Web app combining prayer times and weather for any city
+- [**medzlis-bl**](https://github.com/dzenanramic/medzlis-bl) - Next.js + Supabase website with news section, deployed on Vercel
 - [**learning-c**](https://github.com/dzenanramic/learning-c) - My C language learning journey
 
 ## 📊 GitHub stats
